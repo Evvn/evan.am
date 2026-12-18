@@ -13,6 +13,11 @@ export type Project = Readonly<{
 
 const projectCatalog = [
   {
+    title: 'Beams x Crocs – MA-1 & Sukajan',
+    path: 'beams-x-crocs-ma-1-sukajan',
+    video: { provider: 'gumlet', assetId: '6b24da1da6e648b41c153347', duration: 66 },
+  },
+  {
     title: 'Fortnite – Tokyo Treasure Hunters',
     path: 'fortnite-tokyo-treasure-hunters',
     video: { provider: 'gumlet', assetId: '6afeb46c88996d78dd0f4a75', duration: 50 },
